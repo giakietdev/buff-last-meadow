@@ -9,10 +9,11 @@ cách dùng
   - tải thư viện: ```pip install -r requirements.txt```
   - run ```python hi.py```
   - lấy token user discord paste và đợi done
+  
   - đây là chưa mở game:
 
-<video src="module/ex/error.mp4" controls type="video/mp4"></video>
+    ![error](module/ex/error.gif)
 
   - đây là cách làm đúng:
 
-<video src="module/ex/us.mp4" controls type="video/mp4"></video>
+    ![us](module/ex/us.gif)
